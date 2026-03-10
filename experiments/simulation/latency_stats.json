@@ -1,0 +1,36 @@
+{
+  "wisdm": [
+    {
+      "method": "Batch",
+      "det_rate": 100.0,
+      "avg_lat": 7.657142857142857
+    },
+    {
+      "method": "Sliding\nWindow",
+      "det_rate": 100.0,
+      "avg_lat": 1.92
+    },
+    {
+      "method": "Sliding+\nVoting",
+      "det_rate": 100.0,
+      "avg_lat": 1.92
+    }
+  ],
+  "mobiact": [
+    {
+      "method": "Batch",
+      "det_rate": 94.87179487179486,
+      "avg_lat": 7.351351351351352
+    },
+    {
+      "method": "Sliding\nWindow",
+      "det_rate": 98.71794871794873,
+      "avg_lat": 2.846753246753247
+    },
+    {
+      "method": "Sliding+\nVoting",
+      "det_rate": 99.35897435897436,
+      "avg_lat": 2.312258064516129
+    }
+  ]
+}

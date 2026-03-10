@@ -1,0 +1,32 @@
+[
+  {
+    "config": "Full Model (Ours)",
+    "eer": 0.08680555555555557,
+    "params": 435520
+  },
+  {
+    "config": "w/o Positional Encoding",
+    "eer": 0.125,
+    "params": 429120
+  },
+  {
+    "config": "1 Transformer Layer",
+    "eer": 0.09826388888888887,
+    "params": 170560
+  },
+  {
+    "config": "2 Transformer Layers",
+    "eer": 0.06770833333333333,
+    "params": 303040
+  },
+  {
+    "config": "w/o Data Augmentation",
+    "eer": 0.10729166666666665,
+    "params": 435520
+  },
+  {
+    "config": "Pure Contrastive Loss",
+    "eer": 0.0809027777777778,
+    "params": 435520
+  }
+]

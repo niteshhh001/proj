@@ -1,0 +1,20 @@
+{
+  "wisdm": {
+    "dataset": "wisdm",
+    "total_attacks": 56,
+    "total_detected": 56,
+    "detection_rate": 100.0,
+    "avg_latency": 0.19642857142857142,
+    "avg_latency_sec": 6.285714285714286,
+    "min_latency_sec": 0.0
+  },
+  "mobiact": {
+    "dataset": "mobiact",
+    "total_attacks": 156,
+    "total_detected": 148,
+    "detection_rate": 94.87179487179486,
+    "avg_latency": 0.14864864864864866,
+    "avg_latency_sec": 4.756756756756757,
+    "min_latency_sec": 0.0
+  }
+}
