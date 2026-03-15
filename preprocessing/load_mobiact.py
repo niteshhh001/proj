@@ -96,7 +96,7 @@ def load_mobiact(data_dir):
 
 
 if __name__ == "__main__":
-    DATA_DIR = r"C:\Users\Nitesh\Downloads\MobiAct_Dataset_v2.0\MobiAct_Dataset_v2.0\Annotated Data"
+    DATA_DIR = r"D:\Projects\8th Sem Project\Project\MobiAct_Dataset_v2.0\MobiAct_Dataset_v2.0\Annotated Data"
 
     if not os.path.exists(DATA_DIR):
         print(f"❌ Path not found: {DATA_DIR}")
