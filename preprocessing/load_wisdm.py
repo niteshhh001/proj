@@ -39,7 +39,7 @@ def load_wisdm(filepath):
 
 
 if __name__ == "__main__":
-    filepath = "../data/raw/WISDM_ar_v1.1_raw.txt"
+    filepath = "../../WISDM_ar_v1.1_raw.txt"
 
     if not os.path.exists(filepath):
         print("❌ Dataset file not found!")
